@@ -1,0 +1,71 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Crop Yield Model Report</title>
+<style>body{font-family:sans-serif;margin:2em;max-width:900px}table{border-collapse:collapse}td,th{border:1px solid #999;padding:4px 8px}</style></head>
+<body><h1>Crop Yield Model -- Simulation Report</h1><p><em>Educational model only -- NOT an agronomic recommendation tool. Synthetic weather, single soil layer, no nutrients/pests, no field calibration.</em></p>
+<table><tr><th>Scenario</th><th>Rain mm</th><th>ETa mm</th><th>Biomass RUE g/m2</th><th>Yield RUE t/ha</th><th>Yield WP t/ha</th></tr><tr><td>normal</td><td>200.0</td><td>266.9</td><td>1884.2</td><td>9.42</td><td>8.39</td></tr><tr><td>dry</td><td>120.0</td><td>214.6</td><td>1498.3</td><td>7.49</td><td>6.38</td></tr><tr><td>wet</td><td>280.0</td><td>316.4</td><td>2253.8</td><td>11.27</td><td>10.32</td></tr><tr><td>hot</td><td>170.8</td><td>258.4</td><td>1718.0</td><td>8.59</td><td>7.65</td></tr><tr><td>irrigated</td><td>200.0</td><td>348.4</td><td>2538.5</td><td>12.69</td><td>11.38</td></tr></table>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320">
+<rect width="100%" height="100%" fill="white"/>
+<text x="360.0" y="22" text-anchor="middle" font-size="15" font-family="sans-serif">Yield by scenario (RUE pathway)</text>
+<line x1="60" y1="270.0" x2="700" y2="270.0" stroke="#ddd"/>
+<text x="54" y="274.0" text-anchor="end" font-size="11" font-family="sans-serif">0.0</text>
+<line x1="60" y1="211.5" x2="700" y2="211.5" stroke="#ddd"/>
+<text x="54" y="215.5" text-anchor="end" font-size="11" font-family="sans-serif">3.6</text>
+<line x1="60" y1="153.0" x2="700" y2="153.0" stroke="#ddd"/>
+<text x="54" y="157.0" text-anchor="end" font-size="11" font-family="sans-serif">7.3</text>
+<line x1="60" y1="94.5" x2="700" y2="94.5" stroke="#ddd"/>
+<text x="54" y="98.5" text-anchor="end" font-size="11" font-family="sans-serif">10.9</text>
+<line x1="60" y1="36.0" x2="700" y2="36.0" stroke="#ddd"/>
+<text x="54" y="40.0" text-anchor="end" font-size="11" font-family="sans-serif">14.6</text>
+<text x="16" y="153.0" font-size="12" font-family="sans-serif" transform="rotate(-90 16 153.0)" text-anchor="middle">t/ha</text>
+<rect x="79.2" y="119.0" width="89.6" height="151.0" fill="#2e7d32"/>
+<text x="124.0" y="115.0" text-anchor="middle" font-size="11" font-family="sans-serif">9.42</text>
+<text x="124.0" y="288" text-anchor="middle" font-size="11" font-family="sans-serif">normal</text>
+<rect x="207.2" y="149.9" width="89.6" height="120.1" fill="#2e7d32"/>
+<text x="252.0" y="145.9" text-anchor="middle" font-size="11" font-family="sans-serif">7.49</text>
+<text x="252.0" y="288" text-anchor="middle" font-size="11" font-family="sans-serif">dry</text>
+<rect x="335.2" y="89.3" width="89.6" height="180.7" fill="#2e7d32"/>
+<text x="380.0" y="85.3" text-anchor="middle" font-size="11" font-family="sans-serif">11.27</text>
+<text x="380.0" y="288" text-anchor="middle" font-size="11" font-family="sans-serif">wet</text>
+<rect x="463.2" y="132.3" width="89.6" height="137.7" fill="#2e7d32"/>
+<text x="508.0" y="128.3" text-anchor="middle" font-size="11" font-family="sans-serif">8.59</text>
+<text x="508.0" y="288" text-anchor="middle" font-size="11" font-family="sans-serif">hot</text>
+<rect x="591.2" y="66.5" width="89.6" height="203.5" fill="#2e7d32"/>
+<text x="636.0" y="62.5" text-anchor="middle" font-size="11" font-family="sans-serif">12.69</text>
+<text x="636.0" y="288" text-anchor="middle" font-size="11" font-family="sans-serif">irrigated</text>
+</svg><svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320">
+<rect width="100%" height="100%" fill="white"/>
+<text x="360.0" y="22" text-anchor="middle" font-size="15" font-family="sans-serif">Biomass accumulation -- normal</text>
+<line x1="60" y1="280.0" x2="700" y2="280.0" stroke="#ddd"/>
+<text x="54" y="284.0" text-anchor="end" font-size="11" font-family="sans-serif">0.0</text>
+<line x1="60" y1="219.0" x2="700" y2="219.0" stroke="#ddd"/>
+<text x="54" y="223.0" text-anchor="end" font-size="11" font-family="sans-serif">471.1</text>
+<line x1="60" y1="158.0" x2="700" y2="158.0" stroke="#ddd"/>
+<text x="54" y="162.0" text-anchor="end" font-size="11" font-family="sans-serif">942.1</text>
+<line x1="60" y1="97.0" x2="700" y2="97.0" stroke="#ddd"/>
+<text x="54" y="101.0" text-anchor="end" font-size="11" font-family="sans-serif">1413.2</text>
+<line x1="60" y1="36.0" x2="700" y2="36.0" stroke="#ddd"/>
+<text x="54" y="40.0" text-anchor="end" font-size="11" font-family="sans-serif">1884.2</text>
+<text x="16" y="158.0" font-size="12" font-family="sans-serif" transform="rotate(-90 16 158.0)" text-anchor="middle">g/m2</text>
+<polyline fill="none" stroke="#2e7d32" stroke-width="2" points="60.0,279.9 66.7,279.7 73.5,279.6 80.2,279.4 86.9,279.1 93.7,278.9 100.4,278.6 107.2,278.2 113.9,277.9 120.6,277.5 127.4,277.0 134.1,276.4 140.8,275.6 147.6,274.8 154.3,273.9 161.1,272.9 167.8,271.9 174.5,270.6 181.3,269.1 188.0,267.5 194.7,265.7 201.5,263.8 208.2,261.9 214.9,259.9 221.7,257.4 228.4,254.6 235.2,251.8 241.9,248.5 248.6,245.1 255.4,241.8 262.1,237.9 268.8,234.3 275.6,231.7 282.3,227.5 289.1,223.2 295.8,218.5 302.5,214.0 309.3,210.1 316.0,205.5 322.7,200.8 329.5,196.6 336.2,192.0 342.9,187.8 349.7,183.4 356.4,178.8 363.2,174.5 369.9,169.7 376.6,164.9 383.4,161.5 390.1,156.8 396.8,152.3 403.6,147.7 410.3,143.7 417.1,139.8 423.8,136.2 430.5,132.5 437.3,129.1 444.0,126.1 450.7,123.2 457.5,120.8 464.2,118.6 470.9,117.4 477.7,113.7 484.4,110.4 491.2,107.3 497.9,104.7 504.6,101.2 511.4,98.1 518.1,95.1 524.8,92.4 531.6,90.1 538.3,86.9 545.1,83.6 551.8,80.7 558.5,77.7 565.3,75.2 572.0,72.9 578.7,70.7 585.5,68.6 592.2,66.6 598.9,64.8 605.7,63.2 612.4,61.7 619.2,60.2 625.9,59.0 632.6,57.3 639.4,55.9 646.1,53.9 652.8,52.4 659.6,50.4 666.3,47.8 673.1,45.1 679.8,42.8 686.5,40.5 693.3,39.3 700.0,36.0"/>
+<polyline fill="none" stroke="#1565c0" stroke-width="2" points="60.0,280.0 66.7,279.9 73.5,279.9 80.2,279.8 86.9,279.8 93.7,279.7 100.4,279.6 107.2,279.5 113.9,279.4 120.6,279.3 127.4,279.2 134.1,279.0 140.8,278.8 147.6,278.6 154.3,278.3 161.1,278.0 167.8,277.5 174.5,277.0 181.3,276.4 188.0,275.7 194.7,274.9 201.5,273.9 208.2,272.8 214.9,271.5 221.7,270.0 228.4,268.4 235.2,266.5 241.9,264.5 248.6,262.3 255.4,259.8 262.1,257.2 268.8,254.4 275.6,251.3 282.3,248.1 289.1,244.7 295.8,241.2 302.5,237.5 309.3,233.6 316.0,229.6 322.7,225.4 329.5,221.1 336.2,216.6 342.9,212.0 349.7,207.3 356.4,202.5 363.2,197.5 369.9,192.5 376.6,187.6 383.4,182.8 390.1,177.8 396.8,172.8 403.6,168.1 410.3,163.7 417.1,159.6 423.8,155.8 430.5,152.2 437.3,148.9 444.0,145.8 450.7,143.0 457.5,140.4 464.2,137.9 470.9,135.7 477.7,132.0 484.4,128.5 491.2,125.2 497.9,121.8 504.6,118.2 511.4,114.8 518.1,111.6 524.8,108.7 531.6,105.6 538.3,101.9 545.1,98.5 551.8,95.4 558.5,92.4 565.3,89.7 572.0,87.1 578.7,84.9 585.5,82.9 592.2,81.1 598.9,79.5 605.7,78.0 612.4,76.8 619.2,75.6 625.9,74.6 632.6,73.5 639.4,72.4 646.1,71.3 652.8,70.2 659.6,69.0 666.3,67.7 673.1,66.5 679.8,65.5 686.5,64.6 693.3,63.9 700.0,62.8"/>
+<rect x="60" y="302" width="12" height="4" fill="#2e7d32"/>
+<text x="76" y="306" font-size="11" font-family="sans-serif">RUE</text>
+<rect x="133" y="302" width="12" height="4" fill="#1565c0"/>
+<text x="149" y="306" font-size="11" font-family="sans-serif">WP*</text>
+</svg><svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320">
+<rect width="100%" height="100%" fill="white"/>
+<text x="360.0" y="22" text-anchor="middle" font-size="15" font-family="sans-serif">Soil water storage -- normal</text>
+<line x1="60" y1="280.0" x2="700" y2="280.0" stroke="#ddd"/>
+<text x="54" y="284.0" text-anchor="end" font-size="11" font-family="sans-serif">0.0</text>
+<line x1="60" y1="219.0" x2="700" y2="219.0" stroke="#ddd"/>
+<text x="54" y="223.0" text-anchor="end" font-size="11" font-family="sans-serif">35.1</text>
+<line x1="60" y1="158.0" x2="700" y2="158.0" stroke="#ddd"/>
+<text x="54" y="162.0" text-anchor="end" font-size="11" font-family="sans-serif">70.2</text>
+<line x1="60" y1="97.0" x2="700" y2="97.0" stroke="#ddd"/>
+<text x="54" y="101.0" text-anchor="end" font-size="11" font-family="sans-serif">105.3</text>
+<line x1="60" y1="36.0" x2="700" y2="36.0" stroke="#ddd"/>
+<text x="54" y="40.0" text-anchor="end" font-size="11" font-family="sans-serif">140.4</text>
+<text x="16" y="158.0" font-size="12" font-family="sans-serif" transform="rotate(-90 16 158.0)" text-anchor="middle">mm</text>
+<polyline fill="none" stroke="#6a1b9a" stroke-width="2" points="60.0,46.0 66.7,48.5 73.5,50.7 80.2,53.2 86.9,53.8 93.7,56.1 100.4,58.8 107.2,56.6 113.9,54.8 120.6,36.0 127.4,38.5 134.1,40.6 140.8,43.2 147.6,45.7 154.3,48.5 161.1,51.4 167.8,54.5 174.5,57.9 181.3,61.8 188.0,66.0 194.7,70.1 201.5,74.4 208.2,67.4 214.9,58.3 221.7,63.2 228.4,68.7 235.2,69.0 241.9,74.5 248.6,80.0 255.4,76.2 262.1,82.9 268.8,79.1 275.6,52.7 282.3,60.4 289.1,67.3 295.8,74.5 302.5,75.8 309.3,67.8 316.0,71.3 322.7,79.4 329.5,87.3 336.2,95.6 342.9,104.0 349.7,113.1 356.4,123.3 363.2,132.9 369.9,142.6 376.6,152.7 383.4,136.2 390.1,144.0 396.8,154.0 403.6,163.3 410.3,171.2 417.1,178.5 423.8,185.2 430.5,192.3 437.3,198.9 444.0,204.7 450.7,210.6 457.5,215.7 464.2,220.3 470.9,181.9 477.7,187.4 484.4,194.0 491.2,190.6 497.9,183.2 504.6,190.3 511.4,196.7 518.1,202.9 524.8,197.6 531.6,183.4 538.3,190.1 545.1,196.2 551.8,201.8 558.5,207.8 565.3,213.1 572.0,218.0 578.7,222.2 585.5,226.2 592.2,229.6 598.9,232.6 605.7,235.4 612.4,237.9 619.2,240.2 625.9,232.0 632.6,234.2 639.4,223.8 646.1,226.4 652.8,210.7 659.6,198.2 666.3,200.3 673.1,203.1 679.8,205.0 686.5,207.1 693.3,157.4 700.0,159.8"/>
+<rect x="60" y="302" width="12" height="4" fill="#6a1b9a"/>
+<text x="76" y="306" font-size="11" font-family="sans-serif">storage</text>
+</svg><h2>Validation</h2><ul><li>PASS gdd_capped_hand: GDD(20,32)=15.0 expected 15</li><li>PASS gdd_below_base_zero: GDD(5,9)=0.0</li><li>PASS ra_equator_equinox: Ra=37.82 MJ/m2/day</li><li>PASS et0_hargreaves_hand: ET0=4.661 expected 4.661 mm/day</li><li>PASS water_conservation: in-out=-66.8698 dStorage=-66.8698</li><li>PASS interception_zero_lai: f(LAI=0)=0</li><li>PASS interception_large_lai: f(LAI=10)=0.9985</li><li>PASS rue_one_day_exact: dB=19.0 g/m2 expected 19</li><li>PASS yield_conversion: yield=10.0 t/ha expected 10</li><li>PASS ks_full_when_wet: Ks=1 at FC</li><li>PASS ks_below_one_when_dry: Ks(dry)=0.222</li><li>PASS irrigated_beats_rainfed: irrigated=12.693 rainfed=9.421 t/ha</li><li>PASS gdd_monotone: final GDD=1501.8</li><li>PASS dry_less_rain: dry=120.0 normal=200.0 mm</li><li>PASS biomass_positive: RUE=1884.2 WP=1677.3 g/m2</li><li>PASS soil_step_conservation: residual=0.00e+00</li></ul></body></html>

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crop-yield-model"
+version = "1.0.0"
+description = "Educational maize crop-yield simulation: FAO-56 ET0, GDD phenology, soil water balance, RUE + AquaCrop WP* biomass (stdlib only)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+crop-yield-model = "crop_yield_model.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

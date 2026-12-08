@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320">
+<rect width="100%" height="100%" fill="white"/>
+<text x="360.0" y="22" text-anchor="middle" font-size="15" font-family="sans-serif">Yield by scenario (RUE)</text>
+<line x1="60" y1="270.0" x2="700" y2="270.0" stroke="#ddd"/>
+<text x="54" y="274.0" text-anchor="end" font-size="11" font-family="sans-serif">0.0</text>
+<line x1="60" y1="211.5" x2="700" y2="211.5" stroke="#ddd"/>
+<text x="54" y="215.5" text-anchor="end" font-size="11" font-family="sans-serif">3.6</text>
+<line x1="60" y1="153.0" x2="700" y2="153.0" stroke="#ddd"/>
+<text x="54" y="157.0" text-anchor="end" font-size="11" font-family="sans-serif">7.3</text>
+<line x1="60" y1="94.5" x2="700" y2="94.5" stroke="#ddd"/>
+<text x="54" y="98.5" text-anchor="end" font-size="11" font-family="sans-serif">10.9</text>
+<line x1="60" y1="36.0" x2="700" y2="36.0" stroke="#ddd"/>
+<text x="54" y="40.0" text-anchor="end" font-size="11" font-family="sans-serif">14.6</text>
+<text x="16" y="153.0" font-size="12" font-family="sans-serif" transform="rotate(-90 16 153.0)" text-anchor="middle">t/ha</text>
+<rect x="79.2" y="119.0" width="89.6" height="151.0" fill="#2e7d32"/>
+<text x="124.0" y="115.0" text-anchor="middle" font-size="11" font-family="sans-serif">9.42</text>
+<text x="124.0" y="288" text-anchor="middle" font-size="11" font-family="sans-serif">normal</text>
+<rect x="207.2" y="149.9" width="89.6" height="120.1" fill="#2e7d32"/>
+<text x="252.0" y="145.9" text-anchor="middle" font-size="11" font-family="sans-serif">7.49</text>
+<text x="252.0" y="288" text-anchor="middle" font-size="11" font-family="sans-serif">dry</text>
+<rect x="335.2" y="89.3" width="89.6" height="180.7" fill="#2e7d32"/>
+<text x="380.0" y="85.3" text-anchor="middle" font-size="11" font-family="sans-serif">11.27</text>
+<text x="380.0" y="288" text-anchor="middle" font-size="11" font-family="sans-serif">wet</text>
+<rect x="463.2" y="132.3" width="89.6" height="137.7" fill="#2e7d32"/>
+<text x="508.0" y="128.3" text-anchor="middle" font-size="11" font-family="sans-serif">8.59</text>
+<text x="508.0" y="288" text-anchor="middle" font-size="11" font-family="sans-serif">hot</text>
+<rect x="591.2" y="66.5" width="89.6" height="203.5" fill="#2e7d32"/>
+<text x="636.0" y="62.5" text-anchor="middle" font-size="11" font-family="sans-serif">12.69</text>
+<text x="636.0" y="288" text-anchor="middle" font-size="11" font-family="sans-serif">irrigated</text>
+</svg>

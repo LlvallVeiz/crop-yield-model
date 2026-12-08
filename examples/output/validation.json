@@ -1,0 +1,82 @@
+[
+  {
+    "name": "gdd_capped_hand",
+    "passed": true,
+    "detail": "GDD(20,32)=15.0 expected 15"
+  },
+  {
+    "name": "gdd_below_base_zero",
+    "passed": true,
+    "detail": "GDD(5,9)=0.0"
+  },
+  {
+    "name": "ra_equator_equinox",
+    "passed": true,
+    "detail": "Ra=37.82 MJ/m2/day"
+  },
+  {
+    "name": "et0_hargreaves_hand",
+    "passed": true,
+    "detail": "ET0=4.661 expected 4.661 mm/day"
+  },
+  {
+    "name": "water_conservation",
+    "passed": true,
+    "detail": "in-out=-66.8698 dStorage=-66.8698"
+  },
+  {
+    "name": "interception_zero_lai",
+    "passed": true,
+    "detail": "f(LAI=0)=0"
+  },
+  {
+    "name": "interception_large_lai",
+    "passed": true,
+    "detail": "f(LAI=10)=0.9985"
+  },
+  {
+    "name": "rue_one_day_exact",
+    "passed": true,
+    "detail": "dB=19.0 g/m2 expected 19"
+  },
+  {
+    "name": "yield_conversion",
+    "passed": true,
+    "detail": "yield=10.0 t/ha expected 10"
+  },
+  {
+    "name": "ks_full_when_wet",
+    "passed": true,
+    "detail": "Ks=1 at FC"
+  },
+  {
+    "name": "ks_below_one_when_dry",
+    "passed": true,
+    "detail": "Ks(dry)=0.222"
+  },
+  {
+    "name": "irrigated_beats_rainfed",
+    "passed": true,
+    "detail": "irrigated=12.693 rainfed=9.421 t/ha"
+  },
+  {
+    "name": "gdd_monotone",
+    "passed": true,
+    "detail": "final GDD=1501.8"
+  },
+  {
+    "name": "dry_less_rain",
+    "passed": true,
+    "detail": "dry=120.0 normal=200.0 mm"
+  },
+  {
+    "name": "biomass_positive",
+    "passed": true,
+    "detail": "RUE=1884.2 WP=1677.3 g/m2"
+  },
+  {
+    "name": "soil_step_conservation",
+    "passed": true,
+    "detail": "residual=0.00e+00"
+  }
+]
